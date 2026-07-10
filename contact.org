@@ -1,9 +1,22 @@
 #+title: Contact | Sidney PEPO's Website
 #+author: Sidney PEPO
-#+date: [2026-06-30 Tue]
+#+date: [2026-07-10 Fri]
 
 * Contact
 :PROPERTIES:
 :CUSTOM_ID: contact
 :END:
 - E-mail: [[mailto:sidneypepo@disroot.org][sidneypepo@disroot.org]] ([[file:sidneypepo/pgp/0xA188DCCE6CD96D52.asc][PGP key]])
+
+- LinkedIn: [[https://www.linkedin.com/in/sidneypepo][sidneypepo]]
+
+- Git: [[https://codeberg.org/sidneypepo][sidneypepo (Codeberg)]], [[https://git.disroot.org/sidneypepo][sidneypepo (Disroot's Git)]],
+  [[https://github.com/sidneypepo][sidneypepo (GitHub)]], [[https://gitlab.com/sidneypepo][sidneypepo (GitLab)]]
+
+- YouTube: [[https://www.youtube.com/@sidneypepo][sidneypepo (general)]], [[https://www.youtube.com/@sysb1n][sysb1n (technical)]]
+
+- ORCID: [[https://orcid.org/0009-0009-6648-1461][0009-0009-6648-1461]]
+
+- ResearchGate: [[https://www.researchgate.net/profile/Sidney-Pinto-2][Sidney-Pinto-2]]
+
+- Lattes: [[https://lattes.cnpq.br/1727009327749804][1727009327749804]]
