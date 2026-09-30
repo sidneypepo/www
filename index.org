@@ -1,6 +1,7 @@
 #+title: Sidney PEPO's Website
 #+author: Sidney PEPO
-#+date: [2026-06-30 Tue]
+#+date: [2026-09-30 Wed]
+#+options: toc:nil
 
 * Home
 :PROPERTIES:

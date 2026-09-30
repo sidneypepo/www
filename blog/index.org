@@ -1,0 +1,26 @@
+#+title: Blog | Sidney PEPO's Website
+#+author: Sidney PEPO
+#+date: [2026-09-30 Wed]
+
+* Blog
+:PROPERTIES:
+:CUSTOM_ID: blog
+:END:
+
+Here's the place where all my texts will be stored, just like a personal diary
+(or "second brain", as some people often call it). Here you'll find absolutely
+anything, from ridiculously specialized stuff to silly everyday-life tips. Life
+isn't just about sitting all day long in front of my /beep-boop machine/
+(formerly PC), right?))
+
+#+begin_quote
+Note: if that's your first time here, I recommend you to read the [[file:20260930_en.org::#wrapping_it_up][first blog
+post]] for more information about this blog.
+#+end_quote
+
+** 2026
+:PROPERTIES:
+:CUSTOM_ID: 2026
+:END:
+
+- [[file:20260930_en.org][[20260930] Hello World!]]

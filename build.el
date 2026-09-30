@@ -80,6 +80,7 @@
 		 :author ""
 		 :html-doctype "html5"
 		 :html-head "<meta name=\"color-scheme\" content=\"dark light\">
+<link rel=\"icon\" href=\"/sidneypepo/res/logo/favicon.ico\" type=\"image/x-icon\">
 <link rel=\"stylesheet\" href=\"/assets/css/style.css\" type=\"text/css\"/>"
 		 :html-head-include-default-style nil
 		 :html-html5-fancy t
@@ -89,14 +90,16 @@
 <p>Copyright (C) 2026 Sidney PEPO</p>
 </footer>"
 		 :html-preamble "<header>
-<h1><a href=\"index.html\">Sidney PEPO</a></h1>
+<a id=\"logo\" href=\"/index.html\"></a>
 </header>
 
-<nav>
+<nav id=\"menu\">
 <form>
-<p><a href=\"index.html\">Home</a><p>
+<p><a href=\"/index.html\">🏠 Home</a><p>
+<p><a href=\"/blog/index.html\">📝 Blog</a><p>
+<p><a href=\"/contact.html\">✉️ Contact</a><p>
 
-<input type=\"checkbox\" id=\"theme-switch\" name=\"theme-switch\" checked>
+<input type=\"checkbox\" name=\"theme-switch\" id=\"theme-switch\" checked>
 <label for=\"theme-switch\" id=\"theme-switch-label\">Theme switch</label>
 </form>
 </nav>"
@@ -107,7 +110,7 @@
 		 :with-date nil
 		 :with-special-strings nil
 		 :with-statistics-cookies nil
-		 :with-toc nil
+		 :with-toc t
 		 :with-title nil)))
 
 (message "[*] Starting build...")

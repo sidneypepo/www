@@ -1,6 +1,7 @@
 #+title: Contact | Sidney PEPO's Website
 #+author: Sidney PEPO
-#+date: [2026-07-10 Fri]
+#+date: [2026-09-30 Wed]
+#+options: toc:nil
 
 * Contact
 :PROPERTIES:

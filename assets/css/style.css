@@ -20,6 +20,10 @@
 	--color-primary: #C00;
 	--color-secundary: #A0C;
 	--color-anchor: #03C;
+
+	--theme-active: "☀️ ";
+
+	--logo: url("/sidneypepo/res/logo/logo_light.png");
 }
 
 :root:has(#theme-switch:checked) {
@@ -32,7 +36,16 @@
 	--color-highlight: #FB1;
 	--color-primary: #FF5050;
 	--color-secundary: #F287F2;
-	--color-anchor: #7391FF;
+	--color-anchor: #53C7FF;
+
+	--theme-active: "🌙 ";
+
+	--logo: url("/sidneypepo/res/logo/logo_dark.png");
+}
+
+#logo {
+	content: var(--logo);
+	height: 3em;
 }
 
 body {
@@ -55,19 +68,22 @@ body {
 }
 
 header,
-nav,
+#menu,
 footer {
 	background-color: var(--color-bg-alt);
 	text-align: center;
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	z-index: 1;
 }
 
-header,
+header {
+	height: 5em; /* If changed, don't forget to also change it down below! */
+}
+
 footer {
 	height: 4em;
-	z-index: 1;
 }
 
 @media all and (min-width: 38em) {
@@ -91,10 +107,10 @@ footer {
 		top: 0;
 	}
 
-	nav {
+	#menu {
 		position: sticky;
-		top: 4em;
-		height: calc(100vh - 4em);
+		top: 5em;		   /* Here */
+		height: calc(100vh - 5em); /* and here are the change points */
 	}
 
 	#content {
@@ -106,8 +122,20 @@ footer {
 	}
 }
 
-#theme-switch:hover,
+#theme-switch {
+	display: none;
+}
+
+#theme-switch-label {
+	color: var(--color-anchor);
+}
+
+#theme-switch-label::before {
+	content: var(--theme-active);
+}
+
 #theme-switch-label:hover {
+	text-decoration: underline;
 	cursor: pointer;
 }
 
@@ -116,9 +144,18 @@ p {
 	padding-bottom: 10pt;
 }
 
+ul,
+ol {
+	padding-bottom: 10pt;
+}
+
 li {
 	padding: 1pt 0;
 	margin-left: 12pt;
+}
+
+li :is(ul, ol) {
+	padding-bottom: 0;
 }
 
 a {
@@ -154,12 +191,21 @@ td {
 	border: 1px solid var(--color-fg-alt);
 }
 
-blockquote {
+blockquote,
+#text-table-of-contents {
 	color: var(--color-fg-alt);
 	background-color: var(--color-bg-alt);
 	border-left: solid 3px;
 	padding: 10pt 10pt 0 10pt;
 	margin: 5pt 0;
+}
+
+code {
+	font-family: "IojetkaNF Web", monospace;
+	font-size: 11pt;
+	color: var(--color-fg-alt);
+	background-color: var(--color-bg-alt);
+	padding: 1pt 4pt;
 }
 
 :is(h1, h2),
@@ -168,7 +214,7 @@ blockquote {
 	text-align: center;
 }
 
-:is(header, nav, footer) * {
+:is(header, #menu, footer) * {
 	padding: 0;
 	margin: 0;
 }

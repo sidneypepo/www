@@ -1,0 +1,287 @@
+#+title: Hello World! | Sidney PEPO's Website
+#+author: Sidney PEPO
+#+date: [2026-09-30 Wed]
+
+* Hello World!
+:PROPERTIES:
+:CUSTOM_ID: hello_world
+:END:
+
+Hello world! This is my very first blog post!!!))))
+
+Well, I think it's obvious, but hi, my name is Sidney. I'm a /Bostileiro/
+(formerly Brazilian) and I'm currently 21 yo (I'll update my age as long as I
+get older xd). Should I create an [[file:#][About page]] to talk more about me? Maybe..
+
+Anyways, for this first text I believe it's fair to explain why I've decided to
+create a blog in first place.
+
+** Introduction
+:PROPERTIES:
+:CUSTOM_ID: introduction
+:END:
+
+So, this project was planned since before I even bought the ~sidneypepo.com~
+domain. The original idea was to host a place to store all my texts, just like a
+personal diary (or "second brain", as some people often call it), and such texts
+could be about pretty much anything, as will be explained soon.
+
+However, despite having the required know-how and everything ready to start, I
+never did... Until NOW, because after YEARS I'm finally moving my ass to write
+some texts! This represents a feeling of well-being that I simply cannot
+describe. I'm really really excited!!
+
+This might sound like I'm just glad about my most recent relief, but, in fact,
+that's WAY more than an achievement for me. If I say that the texts could be
+about *anything*, this means that the whole point of this blog is the actual
+content of my texts and NOT their minor details, right? [[https://youtu.be/ZXsQAXx_ao0][/Just doing them/]], in
+other words.
+
+But that's not obvious? And why this "just do it" thing matters this much for
+me? Well, I'll be clear: I don't know exactly when, but I kinda spent the last
+few years of my life without even touching most of my personal projects.
+
+** Unhealthy Life
+:PROPERTIES:
+:CUSTOM_ID: unhealthy_life
+:END:
+
+Since I was aging more and more perfectionist, I either never finished projects
+(some of them ready for release) neither started nothing else, because I knew
+that I simply cannot achieve the desired level of perfection I wanted, EVEN for
+the most ordinary stuff you can imagine.
+
+Add to that equation the fact that I pretty much forgot what "rest" means due to
+the massive workloads that I've been into at the high school, college and "job"
+(oh yes, you guessed it right: I also overloaded myself trying to do the best
+even when not needed during projects from those environments). These "busy"
+years lasted from around the beginning of 2020 to the mid of 2026 (about 6.5
+years).
+
+*THANKS GOD* I never had a burnout or any other psychological or physical
+drawbacks driven by such unhealthy lifestyle. I truly believe I'm somehow
+blessed, because the ONLY actual bad thing that happened with me in this while
+was an [[https://youtu.be/uozkMt3O2_o][avoidable injury in the foot]] (which was not caused by such bad habits,
+instead it was my bad).
+
+So, after drastically reducing all my "essential surviving activities" and
+dealing with the sad reality that all of my projects were orphaned, thankfully
+this hard phase has passed and now I can return to a regular life, right?..
+Right??
+
+*NOPE :D*
+
+** Scars
+:PROPERTIES:
+:CUSTOM_ID: scars
+:END:
+
+The given description of my last years was nothing but a quick overview of a
+deadly-busy moment of life that probably everyone passed or will pass. That's
+fine and normal, I think, because most of us won't die from this. Moreover, each
+moment of such periods gives us scars that, in some cases, will never disappear
+(again, that's completely normal, it's just Life being.. Life).
+
+In my case, I cited these "scars" exactly because they don't disappear quickly.
+Instead, I needed (and still need) a lot of meditation to treat them and in
+order to get back to game. I think some of them deserves dedicated articles from
+mine, but I'll provide some examples here to be more clear.
+
+The first one was my sleep. Due to the high-performance and efforts I used to
+deliver to my endeavors, I don't remember when I used to sleep before 6 AM. You
+didn't read it wrong: I was sleeping *AFTER 6 AM*. Sickening, huhn?
+
+The second one is my ability to write. In almost all Brazilian HS's, instead of
+studying what normal people across the globe study, we are trained 100% of time
+to make high scores at ENEM, an exam required to ingress at public
+colleges/universities. Everything fine, right? Uh, not quite.
+
+This fucked up piece of crap deserves an article just for it, but, to be short,
+I can summarize like this: you are conditioned to literally *UNLEARN* how to
+write, because you need to follow a bunch of *unclear text guidelines* and
+missing any of them makes your score lower. Imagine yourself writing and
+rewriting a ton of generic and "queer" texts for 3 years in a row and you never
+lift your score even when you fix your previous mistakes. It sucks, but that's
+how it is! I hope you got why I'm complaining about how hard writing has become
+to me.(((
+
+The third (and last) example is that I am, as a professional, trapped in some
+sort of limbo. At the time of this writing:
+
+1. I finished *EVERYTHING* from college and simply can't do the formalities
+   needed to get my fucking diploma due to many issues created by the
+   institution;
+
+2. I had my first paper accepted in the most relevant academic event about
+   cybersecurity from Brazil, SBSeg 2026, but it was not presented (partially
+   due to the mentioned institutional issues);
+
+3. I don't know what to to with my research projects, because they are too
+   important to abandon, but too complex to continue without any relevant entity
+   backing me;
+
+4. I'm unable get a regular job, because I'm a new player and this seems to be
+   an odd moment to new players get a job, """because""" AI; and
+
+5. I need to give my soul to the devil if I want have my own business, because
+   government of +Bostil+ Brazil;
+
+Like said before, I've been meditating and working to solve those and MANY many
+other small issues. Thanks God everything is going to their respective places.
+
+** Malware Solved My Existential Crisis
+:PROPERTIES:
+:CUSTOM_ID: malware_solved_my_existential_crisis
+:END:
+
+This little story described my life until 2 to 3 months ago. When I crossed the
+end line, I had the "pleasure" to quickly realize that I am a lot of stuff, but,
+at the same time, nothing. Having such perception broke me, because I have
+successfully completed the first big cycle of modern life (the academic, in this
+case). I should be happy, but I wasn't. I was tired and simply had nothing else
+to do, because my personal projects, ambitions and life, in general, were
+abandoned. I'm not exactly a gamer, so even playing games wasn't effective to
+distracted me.
+
+I honestly don't know what defines existential crisis, but I think that this
+transition period was close. This way, I now had "infinite" time to do anything
+that I wanna, but that's a problem: if I have many possibilities, the decision
+making process gets harder and I end up not doing anything, which makes me feel
+worse.
+
+In order to circumvent the decision issue, I've decided to start shooting in the
+dark, like, "hmmm I think today I'll do xyz and tomorrow abc" (spoiler: it
+worked). Among many one-shot things I've tried, I've remembered that I never
+actually studied goop (formerly malware) development so far.
+
+I, then, wrote my first goop: the classic process code injector everyone knows.
+Man, this code was the most cursed I've ever wrote, I'm so ashamed of it, but,
+for some reason, it was also the code I had more fun writing EVER. Then I wrote
+my second goop: the classic process DLL injector. I followed the same cursed
+code recipe and, again, it was so fun.
+
+Thanks to my goop quick start, I kept thinking for a few days about how funny it
+was and asking myself why I never did it before. Soon I realized that this was
+so nice exactly because I just did it, without worries, without trying to make
+it perfect.
+
+** Hard-Resetting Life
+:PROPERTIES:
+:CUSTOM_ID: hard-resetting_life
+:END:
+
+It's been a few weeks since I entered in this "hard-reset phase" and I may stay
+here a bit longer, mostly because it's difficult to overcome bad habits that
+completely reshaped the way you work. I wish I could have noticed this mess
+before, but I know that even if I had realized the perfectionism issue at its
+initial stages, I was also running out of time to fix myself. At the end of the
+day, I like to think that everything happens the way it's supposed to be and I'm
+really grateful for this.
+
+To the end this story I must quickly give examples of major stuff I finally did
+and/or released:
+
+1. Wrote my first 2 goops: it was already explained before;
+
+2. Built my CNC router: it was bought and remained packaged for at least 3
+   years;
+
+3. Fixed and upgraded my RepRap: it was kinda abandoned for 2 years due to
+   multiple design flaws which causes this model to be unstable and unusable, so
+   I swapped the original XYZ axis with more robust mechanisms;
+
+4. Published [[https://rubygems.org/gems/sekishiki][Sekishiki]]: this was already done since January, but it was missing
+   just the README and minor details;
+
+5. Made my first [[https://youtu.be/4UM0jHMDQE0][Russian (parkour) video]]: this was recorded in April, but I
+   never edited neither recorded the audio;
+
+6. Hosted a virtual mail server: I always dreamed of having my very own mail
+   server, and quickly I hosted it and became wise on Postfix and Dovecot config
+   (probably I'll write a comprehensive guide on how to setup a mail server from
+   scratch);
+
+7. Hosted a (emergency only) Matrix instance: I also always dreamed of hosting
+   my own Matrix server, but I don't have many computational resources and my
+   hardware is ~i386~ (which is not compatible with Synapse), so I used [[https://zendrite.pat-s.me][Zendrite]]
+   as my low-end instance; and
+
+8. This blog: I'm FINALLY writing into it, yay \o/
+
+I know, it's not that much, but it is like we say here:
+
+#+begin_quote
+/Corn after corn, chicken fills its crop./ ~Author, Unknown.
+#+end_quote
+
+** Wrapping it up
+:PROPERTIES:
+:CUSTOM_ID: wrapping_it_up
+:END:
+
+As explained in previous sections, I'm relearning how to just do my stuff, this
+time without worrying too much about fine details, and this blog will work as a
+place for me to document everything for myself and, luckily, for others. Imagine
+if someday any of my texts goes right to YC's HN?
+
+Despite the name "blog" and since it is MINE, I believe I should be free to
+write the way I think the content will fit better. Sometimes like a cheat sheet,
+sometimes like an article/research paper and sometimes even incomplete notes or
+just my +completely schizo+ rants (like this one kkkkkkk). What powers this up
+is the fact that my website is entirely generated using the [[https://orgmode.org][ultimate markup
+language: Org]].
+
+#+begin_quote
+Note: the Brazilian way to display his laugh is by hammering the 'k' key. I will
+laugh this way, because I think "ha", "ja", "ха", etc. are weird flavors. This
+also applies for the Russian flavor of ":)", which is just ')'. Way cooler!
+#+end_quote
+
+Talking about Org, I'm unsure if I should start my texts with something like
+this:
+
+#+begin_quote
+Author: Sidney PEPO
+
+Date: 20260930
+#+end_quote
+
+or if it's no needed, since probably I'll be the only one writing here and the
+date is literally in the file name, found in URL. Such metadata can be find
+right at top of every Org file as well. To check them, you can both change
+~.html~ to ~.org~ in the URL or search for it in any mirror of the repo of this
+website (currently available in [[https://codeberg.org/sidneypepo/www][Codeberg]], [[https://git.disroot.org/sidneypepo/www][Disroot's Git]], [[https://github.com/sidneypepo/www][GitHub]] and [[https://gitlab.com/sidneypepo/www][GitLab]]).
+
+To finish this first post, I must say that everything was wrote by hand (while
+listening to [[https://youtu.be/7AJXF6FePdw][this banger]]), so *mistakes SHOULD AND WILL be present*, because no
+AI was or will be used in my blog. Not because I'm an """/AI-denier/""", but
+because AI already knows how to write and do stuff. I don't. I wanna learn and
+*the only way* to do this is putting my back on it.
+
+If you're interested about the topics I'll write in this blog, a few examples
+are:
+
+- Tutorials, notes, guides, how-to's, guides, etc.;
+
+- Unix (Linux, BSD, etc.) stuff, non-Unix (often the micro$lop OS) stuff, other
+  OS stuff;
+
+- Software Engineering, SysAdmin & DevSecOps stuff, self-hosting, etc.;
+
+- Undo (formerly Reverse Engineering), goop (formerly Malware), cat and mouse
+  game (formerly Red and Blue Team TTPs), voodoo (formerly low-level stuff),
+  witchcraft (formerly exploitation stuff), etc.;
+
+- Intel & CoIntel related topics;
+
+- Firmware related stuff, electronics stuff, RF & Ham stuff, "maker" stuff,
+  RepRap & CNC router stuff.;
+
+- Repairing, bushcrafting, DIY, etc.;
+
+- Cooking))); and
+
+- Many other things that I will (or not) enumerate here later;
+
+Thank you for reading my first blog post and welcome to my little internet
+place! :D
