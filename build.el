@@ -1,12 +1,12 @@
 #!/usr/bin/env sh
-":" ; pushd "$(dirname ${0})"; emacs -Q --script "$(basename ${0})" -- "${@}"; exit ${?} # -*- emacs-lisp -*-
+":" ; pushd "$(dirname ${0})"; emacs -Q --script "$(basename ${0})" -- "${@}"; exit ${?} # -*- mode: emacs-lisp; -*-
 ;;; build.el --- Build script for Org-made documents -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2026 Sidney PEPO
+;; Copyright (C) 2026-2027 Sidney PEPO
 
 ;; Author: Sidney PEPO <sidneypepo@disroot.org>
 
-;; Version: 20260630
+;; Version: 20261229
 ;; Keywords: webpage, curriculum vitae, cv, resume
 
 ;; This file is not part of GNU Emacs.
@@ -49,8 +49,6 @@
   :ensure nil)
 (use-package ox-html
   :ensure nil)
-(use-package ox-latex
-  :ensure nil)
 (use-package ox-publish
   :ensure nil)
 
@@ -73,7 +71,7 @@
 		 :base-directory "."
 		 :publishing-directory "."
 		 :base-extension "org"
-		 :exclude "sidneypepo/"
+		 :exclude "sidneypepo/\\|README\\.org"
 		 :recursive t
 		 :publishing-function org-html-publish-to-html
 
@@ -118,5 +116,22 @@
 (org-publish "www")
 
 (message "[+] Build finished!")
+
+(message "[*] Generating sitemap...")
+
+(with-temp-file "sitemap.xml"
+  (insert "<?xml version=\"1.0\" encoding=\"UTF-8\"?>
+<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n")
+
+  (dolist (i (directory-files-recursively "." ".html" nil t t))
+    (insert (format "  <url>
+    <loc>https://www.sidneypepo.com/%s</loc>
+    <lastmod>%s</lastmod>
+    <priority>0.8</priority>
+  </url>\n" (substring i 2) (format-time-string "%Y-%m-%d" (nth 5 (file-attributes i))))))
+
+  (insert "</urlset>\n"))
+
+(message "[+] Sitemap generated!")
 
 ;;; build.el ends here
