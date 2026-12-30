@@ -6,7 +6,7 @@
 
 ;; Author: Sidney PEPO <sidneypepo@disroot.org>
 
-;; Version: 20261229
+;; Version: 20261230
 ;; Keywords: webpage, curriculum vitae, cv, resume
 
 ;; This file is not part of GNU Emacs.
@@ -85,7 +85,7 @@
 		 :html-indent t
 		 :html-metadata-timestamp-format ""
 		 :html-postamble "<footer>
-<p>Copyright (C) 2026 Sidney PEPO</p>
+<p>Copyright &copy; 2026-2027 Sidney PEPO</p>
 </footer>"
 		 :html-preamble "<header>
 <a id=\"logo\" href=\"/index.html\"></a>
@@ -93,12 +93,17 @@
 
 <nav id=\"menu\">
 <form>
-<p><a href=\"/index.html\">🏠 Home</a><p>
-<p><a href=\"/blog/index.html\">📝 Blog</a><p>
-<p><a href=\"/contact.html\">✉️ Contact</a><p>
+<input type=\"checkbox\" name=\"menu_switch\" id=\"menu_switch\">
+<label for=\"menu_switch\" id=\"menu_switch_label\">&nbsp; Menu</label>
 
-<input type=\"checkbox\" name=\"theme-switch\" id=\"theme-switch\" checked>
-<label for=\"theme-switch\" id=\"theme-switch-label\">Theme switch</label>
+<div id=\"menu_items\">
+<p><a href=\"/index.html\">&#xf02dc;&nbsp; Home</a><p>
+<p><a href=\"/blog/index.html\">&#xf14e7;&nbsp; Blog</a><p>
+<p><a href=\"/contact.html\">&#xf01ee;&nbsp; Contact</a><p>
+
+<input type=\"checkbox\" name=\"theme_switch\" id=\"theme_switch\" checked>
+<label for=\"theme_switch\" id=\"theme_switch_label\">&nbsp; Theme switch</label>
+</div>
 </form>
 </nav>"
 		 :html-self-link-headlines t

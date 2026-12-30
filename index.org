@@ -4,9 +4,10 @@
 #+options: toc:nil
 
 * Home
-:PROPERTIES:
-:CUSTOM_ID: home
-:END:
+:properties:
+:custom_id: home
+:end:
+
 #+include: "sidneypepo/cv/cv.org::#summary" :only-contents t
 
 - [[file:curriculum.org][Curriculum Vitae]] ([[file:sidneypepo/cv/cv.pdf][PDF]])

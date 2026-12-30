@@ -10,49 +10,151 @@
 	font-family: "IojetkaNF Web", monospace;
 	color-scheme: dark light;
 
-	--color-bg: #DFDFDA;
-	--color-bg-alt: #E9E9E2;
-	--color-bg-alt2: #EEE;
-	--color-fg: #111111;
-	--color-fg-alt: #444;
+	--color_bg: #DFDFDA;
+	--color_bg_alt: #E9E9E2;
+	--color_bg_alt2: #EEE;
+	--color_fg: #111111;
+	--color_fg_alt: #444;
 
-	--color-highlight: #C80;
-	--color-primary: #C00;
-	--color-secundary: #A0C;
-	--color-anchor: #03C;
+	--color_highlight: #C80;
+	--color_primary: #C00;
+	--color_secundary: #A0C;
+	--color_anchor: #03C;
 
-	--theme-active: "☀️ ";
+	--theme_active: "\f185";
 
 	--logo: url("/sidneypepo/res/logo/logo_light.png");
 }
 
-:root:has(#theme-switch:checked) {
-	--color-bg: #202025;
-	--color-bg-alt: #16161D;
-	--color-bg-alt2: #111;
-	--color-fg: #EEE;
-	--color-fg-alt: #BBB;
+:root:has(#theme_switch:checked) {
+	--color_bg: #202025;
+	--color_bg_alt: #16161D;
+	--color_bg_alt2: #111;
+	--color_fg: #EEE;
+	--color_fg_alt: #BBB;
 
-	--color-highlight: #FB1;
-	--color-primary: #FF5050;
-	--color-secundary: #F287F2;
-	--color-anchor: #53C7FF;
+	--color_highlight: #FB1;
+	--color_primary: #FF5050;
+	--color_secundary: #F287F2;
+	--color_anchor: #53C7FF;
 
-	--theme-active: "🌙 ";
+	--theme_active: "\f186 ";
 
 	--logo: url("/sidneypepo/res/logo/logo_dark.png");
 }
 
-#logo {
-	content: var(--logo);
-	height: 3em;
-}
+
 
 body {
-	background-color: var(--color-bg);
-	color: var(--color-fg);
+	background-color: var(--color_bg);
+	color: var(--color_fg);
 	display: grid;
 	grid-template: min-content auto min-content / auto;
+}
+
+h1,
+h2,
+:is(h1,
+	h2) a {
+	color: var(--color_primary);
+	text-align: center;
+}
+
+p {
+	padding-top: 1pt;
+	padding-bottom: 10pt;
+}
+
+a {
+	color: var(--color_anchor);
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+ul,
+ol {
+	padding-bottom: 10pt;
+}
+
+li {
+	padding: 1pt 0;
+	margin-left: 12pt;
+}
+
+li :is(ul,
+	ol) {
+	padding-bottom: 0;
+}
+
+table {
+	background-color: var(--color_bg_alt);
+	border-spacing: 0px;
+	padding: 10pt;
+	margin: 5pt 0;
+}
+
+tr:nth-child(odd) {
+	background-color: var(--color_bg);
+}
+
+tr:nth-child(even) {
+	background-color: var(--color_bg_alt2);
+}
+
+td {
+	padding: 5pt;
+	border: 1px solid var(--color_fg_alt);
+}
+
+code {
+	font-family: "IojetkaNF Web", monospace;
+	font-size: 11pt;
+	color: var(--color_fg_alt);
+	background-color: var(--color_bg_alt);
+	padding: 1pt 4pt;
+}
+
+header {
+	height: 5em;
+	/* If changed, don't forget to also change it down below! */
+}
+
+footer {
+	height: 4em;
+}
+
+.org-left {
+	text-align: left;
+}
+
+header,
+footer,
+#menu {
+	background-color: var(--color_bg_alt);
+	text-align: center;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	z-index: 1;
+}
+
+:is(header,
+	footer,
+	#menu) * {
+	padding: 0;
+	margin: 0;
+}
+
+blockquote,
+#text-table-of-contents {
+	color: var(--color_fg_alt);
+	background-color: var(--color_bg_alt);
+	border-left: solid 3px;
+	padding: 10pt 10pt 0 10pt;
+	margin: 5pt 0;
 }
 
 #preamble {
@@ -61,29 +163,52 @@ body {
 	top: 0;
 }
 
+#logo {
+	content: var(--logo);
+	height: 3em;
+}
+
+#menu_switch,
+#theme_switch {
+	display: none;
+}
+
+#menu_switch_label,
+#theme_switch_label {
+	display: block;
+	color: var(--color_anchor);
+}
+
+:is(#menu_switch_label,
+	#theme_switch_label):hover {
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+#menu_switch_label::before {
+	content: "\f035c";
+}
+
+:has(#menu_switch:checked) #menu_switch_label::before {
+	content: "\f0156";
+}
+
+#menu_items {
+	display: none;
+}
+
+:has(#menu_switch:checked) #menu_items {
+	display: block;
+}
+
+#theme_switch_label::before {
+	content: var(--theme_active);
+}
+
 #content {
 	text-align: justify;
 	width: 90vw;
 	margin: 0.67em auto;
-}
-
-header,
-#menu,
-footer {
-	background-color: var(--color-bg-alt);
-	text-align: center;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	z-index: 1;
-}
-
-header {
-	height: 5em; /* If changed, don't forget to also change it down below! */
-}
-
-footer {
-	height: 4em;
 }
 
 @media all and (min-width: 38em) {
@@ -97,20 +222,30 @@ footer {
 		grid-template: auto 4em / 20em auto;
 	}
 
-	#preamble {
-		position: static;
-		grid-area: 1 / 1 / -1 / 2;
-	}
-
 	header {
 		position: sticky;
 		top: 0;
 	}
 
+	#preamble {
+		position: static;
+		grid-area: 1 / 1 / -1 / 2;
+	}
+
 	#menu {
 		position: sticky;
-		top: 5em;		   /* Here */
-		height: calc(100vh - 5em); /* and here are the change points */
+		top: 5em;
+		/* Here */
+		height: calc(100vh - 5em);
+		/* and here are the change points */
+	}
+
+	#menu_switch_label {
+		display: none;
+	}
+
+	#menu_items {
+		display: block;
 	}
 
 	#content {
@@ -120,101 +255,4 @@ footer {
 	#postamble {
 		grid-area: -1 / 2 / -2 / -1;
 	}
-}
-
-#theme-switch {
-	display: none;
-}
-
-#theme-switch-label {
-	color: var(--color-anchor);
-}
-
-#theme-switch-label::before {
-	content: var(--theme-active);
-}
-
-#theme-switch-label:hover {
-	text-decoration: underline;
-	cursor: pointer;
-}
-
-p {
-	padding-top: 1pt;
-	padding-bottom: 10pt;
-}
-
-ul,
-ol {
-	padding-bottom: 10pt;
-}
-
-li {
-	padding: 1pt 0;
-	margin-left: 12pt;
-}
-
-li :is(ul, ol) {
-	padding-bottom: 0;
-}
-
-a {
-	color: var(--color-anchor);
-	text-decoration: none;
-}
-
-a:hover {
-	text-decoration: underline;
-}
-
-.org-left {
-	text-align: left;
-}
-
-table {
-	background-color: var(--color-bg-alt);
-	border-spacing: 0px;
-	padding: 10pt;
-	margin: 5pt 0;
-}
-
-tr:nth-child(odd) {
-	background-color: var(--color-bg);
-}
-
-tr:nth-child(even) {
-	background-color: var(--color-bg-alt2);
-}
-
-td {
-	padding: 5pt;
-	border: 1px solid var(--color-fg-alt);
-}
-
-blockquote,
-#text-table-of-contents {
-	color: var(--color-fg-alt);
-	background-color: var(--color-bg-alt);
-	border-left: solid 3px;
-	padding: 10pt 10pt 0 10pt;
-	margin: 5pt 0;
-}
-
-code {
-	font-family: "IojetkaNF Web", monospace;
-	font-size: 11pt;
-	color: var(--color-fg-alt);
-	background-color: var(--color-bg-alt);
-	padding: 1pt 4pt;
-}
-
-:is(h1, h2),
-:is(h1, h2) * {
-	color: var(--color-primary);
-	text-align: center;
-}
-
-:is(header, #menu, footer) * {
-	padding: 0;
-	margin: 0;
 }

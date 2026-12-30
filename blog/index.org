@@ -3,9 +3,9 @@
 #+date: [2026-09-30 Wed]
 
 * Blog
-:PROPERTIES:
-:CUSTOM_ID: blog
-:END:
+:properties:
+:custom_id: blog
+:end:
 
 Here's the place where all my texts will be stored, just like a personal diary
 (or "second brain", as some people often call it). Here you'll find absolutely
@@ -19,8 +19,8 @@ post]] for more information about this blog.
 #+end_quote
 
 ** 2026
-:PROPERTIES:
-:CUSTOM_ID: 2026
-:END:
+:properties:
+:custom_id: 2026
+:end:
 
 - [[file:20260930_en.org][[20260930] Hello World!]]

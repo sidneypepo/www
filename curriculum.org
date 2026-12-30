@@ -1,19 +1,21 @@
 #+title: Curriculum Vitae | Sidney PEPO's Website
 #+author: Sidney PEPO
-#+date: [2026-09-30 Wed]
+#+date: [2026-12-29 Tue]
 
 #+include: "sidneypepo/cv/README.org" :only-contents t
 
 * Curriculum Vitae
-:PROPERTIES:
-:CUSTOM_ID: curriculum_vitae
-:END:
+:properties:
+:custom_id: curriculum_vitae
+:end:
+
 Looking for the [[file:sidneypepo/cv/cv.pdf][​*PDF version*? Click here]] to get it.
 
 ** Contact
-:PROPERTIES:
-:CUSTOM_ID: contact
-:END:
+:properties:
+:custom_id: contact
+:end:
+
 Looking for the [[file:contact.org][​*Contact page*? Click here]] to get it.
 
 #+include: "sidneypepo/cv/cv.org" :minlevel 2 :only-contents t

@@ -3,23 +3,23 @@
 #+date: [2026-09-30 Wed]
 
 * Hello World!
-:PROPERTIES:
-:CUSTOM_ID: hello_world
-:END:
+:properties:
+:custom_id: hello_world
+:end:
 
 Hello world! This is my very first blog post!!!))))
 
 Well, I think it's obvious, but hi, my name is Sidney. I'm a /Bostileiro/
-(formerly Brazilian) and I'm currently 21 yo (I'll update my age as long as I
+(formerly Brazilian) and I'm currently 22 yo (I'll update my age as long as I
 get older xd). Should I create an [[file:#][About page]] to talk more about me? Maybe..
 
 Anyways, for this first text I believe it's fair to explain why I've decided to
 create a blog in first place.
 
 ** Introduction
-:PROPERTIES:
-:CUSTOM_ID: introduction
-:END:
+:properties:
+:custom_id: introduction
+:end:
 
 So, this project was planned since before I even bought the ~sidneypepo.com~
 domain. The original idea was to host a place to store all my texts, just like a
@@ -42,9 +42,9 @@ me? Well, I'll be clear: I don't know exactly when, but I kinda spent the last
 few years of my life without even touching most of my personal projects.
 
 ** Unhealthy Life
-:PROPERTIES:
-:CUSTOM_ID: unhealthy_life
-:END:
+:properties:
+:custom_id: unhealthy_life
+:end:
 
 Since I was aging more and more perfectionist, I either never finished projects
 (some of them ready for release) neither started nothing else, because I knew
@@ -72,9 +72,9 @@ Right??
 *NOPE :D*
 
 ** Scars
-:PROPERTIES:
-:CUSTOM_ID: scars
-:END:
+:properties:
+:custom_id: scars
+:end:
 
 The given description of my last years was nothing but a quick overview of a
 deadly-busy moment of life that probably everyone passed or will pass. That's
@@ -112,9 +112,19 @@ sort of limbo. At the time of this writing:
    needed to get my fucking diploma due to many issues created by the
    institution;
 
+   #+begin_quote
+   20261210 update: after a *WHOLE* semester, FINALLY this shit is solved and
+   I'm able to graduate.)))
+   #+end_quote
+
 2. I had my first paper accepted in the most relevant academic event about
    cybersecurity from Brazil, SBSeg 2026, but it was not presented (partially
    due to the mentioned institutional issues);
+
+   #+begin_quote
+   20261128 update: despite not presented, just discovered that it has been
+   [[https://doi.org/10.5753/sbseg_estendido.2026.29877][PUBLISHED and it's open access]]. :D
+   #+end_quote
 
 3. I don't know what to to with my research projects, because they are too
    important to abandon, but too complex to continue without any relevant entity
@@ -126,13 +136,17 @@ sort of limbo. At the time of this writing:
 5. I need to give my soul to the devil if I want have my own business, because
    government of +Bostil+ Brazil;
 
+   #+begin_quote
+   20261219 update: yeah... [[https://nigellagroup.com][I opted for this hard decision]]. x_x
+   #+end_quote
+
 Like said before, I've been meditating and working to solve those and MANY many
 other small issues. Thanks God everything is going to their respective places.
 
 ** Malware Solved My Existential Crisis
-:PROPERTIES:
-:CUSTOM_ID: malware_solved_my_existential_crisis
-:END:
+:properties:
+:custom_id: malware_solved_my_existential_crisis
+:end:
 
 This little story described my life until 2 to 3 months ago. When I crossed the
 end line, I had the "pleasure" to quickly realize that I am a lot of stuff, but,
@@ -166,9 +180,9 @@ so nice exactly because I just did it, without worries, without trying to make
 it perfect.
 
 ** Hard-Resetting Life
-:PROPERTIES:
-:CUSTOM_ID: hard-resetting_life
-:END:
+:properties:
+:custom_id: hard-resetting_life
+:end:
 
 It's been a few weeks since I entered in this "hard-reset phase" and I may stay
 here a bit longer, mostly because it's difficult to overcome bad habits that
@@ -215,9 +229,9 @@ I know, it's not that much, but it is like we say here:
 #+end_quote
 
 ** Wrapping it up
-:PROPERTIES:
-:CUSTOM_ID: wrapping_it_up
-:END:
+:properties:
+:custom_id: wrapping_it_up
+:end:
 
 As explained in previous sections, I'm relearning how to just do my stuff, this
 time without worrying too much about fine details, and this blog will work as a

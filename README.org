@@ -4,7 +4,7 @@
 #+options: toc:nil
 
 * www
-:PROPERTIES:
-:CUSTOM_ID: www
-:END:
+:properties:
+:custom_id: www
+:end:
 This is the repo README. Check [[file:index.org]] for the actual site index.

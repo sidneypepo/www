@@ -18,12 +18,17 @@
 
       <nav id="menu">
 	<form>
-	  <p><a href="/index.html">🏠 Home</a><p>
-	  <p><a href="/blog/index.html">📝 Blog</a><p>
-	  <p><a href="/contact.html">✉️ Contact</a><p>
+	  <input type="checkbox" name="menu_switch" id="menu_switch">
+	  <label for="menu_switch" id="menu_switch_label">&nbsp; Menu</label>
 
-	    <input type="checkbox" name="theme-switch" id="theme-switch" checked>
-	    <label for="theme-switch" id="theme-switch-label">Theme switch</label>
+	  <div id="menu_items">
+	    <p><a href="/index.html">&#xf02dc;&nbsp; Home</a><p>
+	    <p><a href="/blog/index.html">&#xf14e7;&nbsp; Blog</a><p>
+	    <p><a href="/contact.html">&#xf01ee;&nbsp; Contact</a><p>
+
+	      <input type="checkbox" name="theme_switch" id="theme_switch" checked>
+	      <label for="theme_switch" id="theme_switch_label">&nbsp; Theme switch</label>
+	  </div>
 	</form>
       </nav>
     </div>
@@ -470,7 +475,7 @@
     </div>
     <div id="postamble" class="status">
       <footer>
-	<p>Copyright (C) 2026 Sidney PEPO</p>
+	<p>Copyright &copy; 2026-2027 Sidney PEPO</p>
       </footer>
     </div>
   </body>
